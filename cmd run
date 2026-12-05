@@ -1,0 +1,6 @@
+cd Downloads
+set "BOT_TOKEN=9238306922:AAGY0KJWc0860vCmVuncAMtAipvn-0qU6Ck"
+set "QUOTEX_EMAIL=botmin499@gmail.com"
+set "QUOTEX_PASSWORD=Mithun@2006"
+set "GROUP_CHAT_ID=4990817474"
+python quotex_signal_bot_2min.py
